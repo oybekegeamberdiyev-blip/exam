@@ -1,0 +1,103 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+.cantenr{
+width: 100%;
+height: 100vh;
+background-color: #24A1480A;
+}
+header{
+  width: 100%;
+  height: 50px;
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+}
+.header__box--span{
+  align-items: center;
+  display: flex;
+  width: 100px;
+  height: 50px;
+}
+.header__box{
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: #224300;
+  border-radius: 10px;
+}
+.header__box--title{
+  color: white;
+  font-size: 20px;
+  font-weight: 300;
+}
+.header__tit{
+  font-size: 20px;
+ font-weight: 300;
+ font-family: monospace;
+}
+.nav__text{
+  align-items: center;
+  display: flex;
+  gap: 30px;
+}
+.nav__text--title{
+  color: black;
+  font-size: 20px;
+  font-weight: 200;
+}
+.header__icons{
+  width: 200px;
+  height: 50px;
+  background-color: white;
+  align-items: center;
+  display: flex;
+  gap: 50px;
+}
+.header__icons--icon{
+  width: 1px;
+  height: 50px; 
+align-items: center;
+justify-content: center;
+display: flex;
+position: relative;
+}
+.box__icon--eit{
+  width: 20px;
+  height: 20px;
+  background-color: #224300;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  border-radius: 20px;
+  position: absolute;
+  top: 3px;
+  right: 3px;
+}
+.fa-search{
+  font-size: 20px;
+  font-weight: 300;
+}
+.fa-shopping-basket{
+  font-size: 20px;
+  font-weight: 300;
+}
+.box__eit{
+color: white;
+}
+.header__btn{
+  padding: 10px 30px;
+  background-color: #224300;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 300;
+}
+
