@@ -468,11 +468,41 @@ background-color: #f9f8f8;
   width: 300px;
   height: 50px;
   background-color: aqua;
+  position: relative;
 }
 .foot__search{
-  width: 200px;
+  width: 300px;
   height: 50px;
-  background-color: rgb(147, 142, 142);
+  background-color: rgb(240, 240, 240);
+  align-items: center;
+  display: flex;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  position: absolute;
+  right: 130px;
+}
+.foot__search--span{
+  color: grey;
+  position: absolute;
+  left: 50px;
+}
+
+.foot__sourch{
+  width: 170px;
+  z-index: 1;
+  background-color: #396C03;
+  height: 50px;
+  position: absolute;
+  left: 150px;
+  border-radius: 50px;
+}
+
+.foot__sourch--span{
+position: absolute;
+left: 50px; 
+top: 15px; 
+z-index: 1;
+color: #F7F7F7;
 }
 .foot__head--icons{
   align-items: center;
@@ -488,6 +518,9 @@ background-color: #f9f8f8;
   justify-content: center;
   display: flex;
 }
+.fa-facebook-f{
+  color: #F7F7F7;
+}
 .fa-dove{
   color: #4D4D4D;
 }
@@ -496,4 +529,67 @@ background-color: #f9f8f8;
 }
 .fa-instagram{
   color: #4D4D4D;
+}
+footer{
+  width: 100%;
+  height: 600px;
+  background-color: #A8BCA14D;
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+}
+.footer__box--first{
+  line-height: 40px;
+}
+.footer__title--text{
+  color: #396C03;
+}
+.footer__subtitle{
+  width: 240px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.footer__search{
+  align-items: center;
+  display: flex;
+}
+.footer__logo{
+width: 150px;
+height: 30px;
+background-color: #FFFFFF;
+align-items: center;
+justify-content: center;
+display: flex;
+margin-bottom: 20px;
+}
+.footer__ico{
+  width: 40px;
+  height: 30px;
+  background-color: #396C03;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.fa-telegram{
+  color: #F7F7F7;
+}
+.one{
+  color: red;
+}
+.ten{
+  color: blue;
+}
+.eleven{
+  color: darkblue;
+}
+.box__first--title{
+  color: grey;
+}
+.box__first--subtitle{
+  width: 100px;
+  line-height: 50px;
 }
